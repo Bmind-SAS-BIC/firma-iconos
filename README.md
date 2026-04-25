@@ -1,2 +1,2 @@
 # firma-iconos
-iconos para las firmas de outlook
+Iconos para las firmas de outlook
